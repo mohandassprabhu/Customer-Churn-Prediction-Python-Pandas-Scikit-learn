@@ -1,0 +1,11 @@
+customerID,gender,SeniorCitizen,tenure,MonthlyCharges,TotalCharges,Contract,PaymentMethod,Churn
+7590-VHVEG,Female,0,1,29.85,29.85,Month-to-month,Electronic check,Yes
+5575-GNVDE,Male,0,34,56.95,1889.50,One year,Mailed check,No
+3668-QPYBK,Male,0,2,53.85,108.15,Month-to-month,Mailed check,Yes
+7795-CFOCW,Male,0,45,42.30,1840.75,One year,Bank transfer,No
+9237-HQITU,Female,0,2,70.70,151.65,Month-to-month,Electronic check,Yes
+9305-CDSKC,Female,0,8,99.65,820.50,Month-to-month,Credit card,Yes
+1452-KIOVK,Male,0,22,89.10,1949.40,Month-to-month,Electronic check,No
+6713-OKOMC,Female,0,10,29.75,301.90,Month-to-month,Mailed check,Yes
+7892-POOKP,Female,0,28,104.80,3046.05,Month-to-month,Electronic check,Yes
+6388-TABGU,Male,0,62,56.15,3487.95,Two year,Credit card,No
